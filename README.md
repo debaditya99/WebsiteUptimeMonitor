@@ -1,4 +1,3 @@
-```markdown
 # 📡 Site Uptime Monitor
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
@@ -29,7 +28,6 @@ A lightweight, zero-bloat Python monitor designed to watch stubbornly offline UR
 git clone [https://github.com/your-username/site-uptime-monitor.git](https://github.com/your-username/site-uptime-monitor.git)
 cd site-uptime-monitor
 pip install -r requirements.txt
-
 ```
 
 ### 2. Set up phone notifications *(optional, takes 30 seconds)*
