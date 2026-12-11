@@ -95,7 +95,3 @@ Anyone who knows your `ntfy.sh` topic name can view or publish to it. Treat `NTF
 ## 🤝 Contributing
 
 Ideas, bug fixes, and pull requests are welcome. Feel free to open an issue if you want to add support for Slack, Discord, or email webhooks.
-
-```
-
-```
